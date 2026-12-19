@@ -5,7 +5,7 @@
 Summary: Utility for the viewing, editing, and manipulation of binary files
 Name: %{name}
 Version:	2.0.4
-Release:	1
+Release:	2
 License: GPLv1
 Source0: fb_tar.bz2
 Source1: fb_exmp.html
